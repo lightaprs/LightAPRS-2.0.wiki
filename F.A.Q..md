@@ -4,7 +4,11 @@
 - LightAPRS 2.0 has a faster CPU and Flash/Ram doubled
 - LightAPRS 2.0 does not need CH3G0G driver for USB serial port.
 - LightAPRS 2.0 does not need to configure Board Manager (such as MightyCore) for Arduino.
-- LightAPRS 2.0 has a better regulator (wider input voltage range) 
+- LightAPRS 2.0 has a better regulator (wider input voltage range)
+
+**Q. Can I use LightAPRS 2.0 with High Altitude Balloon (HAB) flights such as latex weather balloons?**
+
+**A.** Exactly. But LightAPRS trackers are mainly designed for pico balloon flights, for HABs, we suggest our new product: https://github.com/lightaprs/LightHABTracker-1.0
 
 **Q. Can you share dimensioning for the mounting holes?**
 
